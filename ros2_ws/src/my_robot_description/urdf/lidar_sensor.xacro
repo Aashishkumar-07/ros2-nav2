@@ -16,7 +16,7 @@
             <cylinder radius="${lidar_radius}" length="${lidar_length}"/>
         </geometry>
     </collision>
-    <xacro:solid_cylinder_inertia m="0.1" r="${lidar_radius}" h="${lidar_length}" o_xyz="${(lidar_length + base_length)/2.0} 0 ${base_height/3}" o_rpy="0 ${pi/2} 0"/>
+    <xacro:solid_cylinder_inertia m="0.1" r="${lidar_radius}" h="${lidar_length}" o_xyz="0 0 0" o_rpy="0 0 0"/>
     </link>
 
     <joint name="base_lidar_link" type="fixed">
